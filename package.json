@@ -4,6 +4,8 @@
   "description": "",
   "main": "test.js",
   "scripts": {
+    "dev": "nodemon test.js",
+    "start": "node test.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
@@ -36,7 +38,6 @@
     "picomatch": "^2.3.1",
     "pstree.remy": "^1.1.8",
     "readdirp": "^3.6.0",
-    "semver": "^7.7.2",
     "sequelize": "^6.37.7",
     "simple-update-notifier": "^2.0.0",
     "supports-color": "^5.5.0",
